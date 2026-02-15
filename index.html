@@ -1,0 +1,505 @@
+<!-- Bismillah -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    
+    <title>Mehmood Rafique Shaikh | AML & Compliance Specialist</title>
+    <meta name="description" content="AML Analyst and Compliance Specialist with expertise in Fraud Investigation and Transaction Monitoring.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                container: {
+                    center: true,
+                    padding: "2rem",
+                    screens: {
+                        "2xl": "1400px",
+                    },
+                },
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        border: "hsl(var(--border))",
+                        input: "hsl(var(--input))",
+                        ring: "hsl(var(--ring))",
+                        background: "hsl(var(--background))",
+                        foreground: "hsl(var(--foreground))",
+                        primary: {
+                            DEFAULT: "hsl(var(--primary))",
+                            foreground: "hsl(var(--primary-foreground))",
+                            border: "hsl(var(--primary-border))",
+                        },
+                        secondary: {
+                            DEFAULT: "hsl(var(--secondary))",
+                            foreground: "hsl(var(--secondary-foreground))",
+                        },
+                        destructive: {
+                            DEFAULT: "hsl(var(--destructive))",
+                            foreground: "hsl(var(--destructive-foreground))",
+                        },
+                        muted: {
+                            DEFAULT: "hsl(var(--muted))",
+                            foreground: "hsl(var(--muted-foreground))",
+                        },
+                        accent: {
+                            DEFAULT: "hsl(var(--accent))",
+                            foreground: "hsl(var(--accent-foreground))",
+                        },
+                        popover: {
+                            DEFAULT: "hsl(var(--popover))",
+                            foreground: "hsl(var(--popover-foreground))",
+                        },
+                        card: {
+                            DEFAULT: "hsl(var(--card))",
+                            foreground: "hsl(var(--card-foreground))",
+                        },
+                    },
+                    borderRadius: {
+                        lg: "var(--radius)",
+                        md: "calc(var(--radius) - 2px)",
+                        sm: "calc(var(--radius) - 4px)",
+                    },
+                    keyframes: {
+                        "accordion-down": {
+                            from: { height: 0 },
+                            to: { height: "var(--radix-accordion-content-height)" },
+                        },
+                        "accordion-up": {
+                            from: { height: "var(--radix-accordion-content-height)" },
+                            to: { height: 0 },
+                        },
+                    },
+                    animation: {
+                        "accordion-down": "accordion-down 0.2s ease-out",
+                        "accordion-up": "accordion-up 0.2s ease-out",
+                    },
+                },
+            },
+        }
+    </script>
+
+    <style>
+        :root {
+            /* Base Dark Theme Colors (Replit/Shadcn Style) */
+            --background: 222.2 84% 4.9%;   /* Very Dark Blue/Black */
+            --foreground: 210 40% 98%;      /* White-ish */
+            
+            --card: 222.2 84% 4.9%;
+            --card-foreground: 210 40% 98%;
+            
+            --popover: 222.2 84% 4.9%;
+            --popover-foreground: 210 40% 98%;
+            
+            /* The Cyan Primary Color found in your code (rgb(6,182,212)) */
+            --primary: 189 94% 43%;         /* Cyan-500 */
+            --primary-foreground: 222.2 47.4% 11.2%;
+            --primary-border: 189 94% 43%;
+
+            --secondary: 217.2 32.6% 17.5%;
+            --secondary-foreground: 210 40% 98%;
+            
+            --muted: 217.2 32.6% 17.5%;
+            --muted-foreground: 215 20.2% 65.1%; /* Grey text */
+            
+            --accent: 217.2 32.6% 17.5%;
+            --accent-foreground: 210 40% 98%;
+            
+            --destructive: 0 62.8% 30.6%;
+            --destructive-foreground: 210 40% 98%;
+            
+            --border: 217.2 32.6% 17.5%;
+            --input: 217.2 32.6% 17.5%;
+            --ring: 212.7 26.8% 83.9%;
+            
+            --radius: 0.5rem;
+        }
+
+        /* Glassmorphism Effect */
+        .glass {
+            background: rgba(2, 8, 23, 0.5); /* translucent background */
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Hover Effects */
+        .hover-elevate {
+            transition: all 0.3s ease;
+        }
+        .hover-elevate:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -10px rgba(6, 182, 212, 0.3);
+        }
+        
+        .active-elevate-2:active {
+            transform: translateY(0);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Selection Color */
+        ::selection {
+            background-color: hsl(var(--primary));
+            color: #000;
+        }
+    </style>
+</head>
+
+<body class="bg-background min-h-screen text-foreground font-sans antialiased overflow-x-hidden">
+
+    <div class="flex flex-col min-h-screen">
+        
+        <section class="min-h-screen flex flex-col justify-center items-center relative overflow-hidden px-4 py-20">
+            <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/10 via-background to-background -z-10"></div>
+            <div class="absolute top-1/4 right-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[128px] -z-10 animate-pulse"></div>
+            
+            <div class="text-center space-y-6 max-w-4xl mx-auto z-10 animate-fade-in">
+                <div class="inline-block px-3 py-1 rounded-full border border-primary/30 bg-primary/10 text-primary text-sm mb-4">
+                    Available for Opportunities
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold tracking-tighter text-white drop-shadow-lg">
+                    Mehmood Rafique <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-600">Shaikh</span>
+                </h1>
+                
+                <div class="h-12 flex items-center justify-center">
+                    <span class="font-mono text-primary text-xl md:text-3xl font-bold min-h-[40px] inline-block typing-effect">
+                        Senior Customer Executive
+                    </span>
+                </div>
+                
+                <p class="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+                    Safeguarding financial systems through rigorous transaction monitoring, fraud investigation, and compliance excellence.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center pt-8">
+                    <a href="Mehmood_Shaikh_CV.pdf" download="Mehmood_Shaikh_CV.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover-elevate active-elevate-2 border border-primary-border min-h-10 rounded-md px-8 bg-primary text-background hover:bg-primary/90 font-semibold shadow-[0_0_20px_rgba(6,182,212,0.3)] transition-all hover:scale-105 cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-2 h-4 w-4">
+                            <path d="M12 15V3"></path>
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <path d="m7 10 5 5 5-5"></path>
+                        </svg> 
+                        Download CV
+                    </a>
+                </div>
+            </div>
+            
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <div class="w-6 h-10 border-2 border-muted-foreground rounded-full flex justify-center pt-2">
+                    <div class="w-1 h-3 bg-primary rounded-full"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-4 md:px-8 max-w-7xl mx-auto relative">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-white">Professional Experience</h2>
+            <div class="relative border-l border-primary/20 ml-4 md:ml-12 space-y-12">
+                <div class="relative pl-8 md:pl-12">
+                    <div class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-primary shadow-[0_0_10px_var(--color-primary)]"></div>
+                    
+                    <div class="rounded-xl border bg-card text-card-foreground shadow glass border-l-4 border-l-primary overflow-hidden">
+                        <div class="flex flex-col space-y-1.5 p-6">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-2">
+                                <div>
+                                    <div class="font-semibold tracking-tight text-2xl text-white">Senior Customer Executive</div>
+                                    <div class="text-primary text-lg font-medium mt-1">Firstsource Solution Limited</div>
+                                    <div class="text-sm text-muted-foreground mt-1">Client: Lloyds Banking Group</div>
+                                </div>
+                                <div class="whitespace-nowrap inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold border border-primary/50 text-primary bg-primary/5">
+                                    Aug 2019 – Jan 2026
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0">
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3 text-muted-foreground"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary/70 shrink-0"></span><span>Analyzed alerts from transaction monitoring systems to detect suspicious activities.</span></li>
+                                <li class="flex items-start gap-3 text-muted-foreground"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary/70 shrink-0"></span><span>Conducted in-depth investigations into financial transactions to identify money laundering and fraud.</span></li>
+                                <li class="flex items-start gap-3 text-muted-foreground"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary/70 shrink-0"></span><span>Utilized PEGA Portal, MSP, and CINS for comprehensive client screening and research.</span></li>
+                                <li class="flex items-start gap-3 text-muted-foreground"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary/70 shrink-0"></span><span>Identified Politically Exposed Persons (PEPs) and High Net Worth Individuals (HNWIs) through adverse media checks.</span></li>
+                                <li class="flex items-start gap-3 text-muted-foreground"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary/70 shrink-0"></span><span>Analyzed payment patterns and transaction histories to uncover discrepancies and potential risks.</span></li>
+                                <li class="flex items-start gap-3 text-muted-foreground"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary/70 shrink-0"></span><span>Escalated high-risk situations to compliance teams, ensuring regulatory adherence.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-4 md:px-8 max-w-7xl mx-auto bg-black/20">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-white">Technical Expertise</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="md:col-span-2 glass rounded-xl p-6 md:p-8">
+                    <div class="flex items-center gap-3 mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8 text-primary">
+                            <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                            <path d="m9 12 2 2 4-4"></path>
+                        </svg>
+                        <h3 class="text-2xl font-bold text-white">Core Competencies</h3>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="bg-background/40 p-4 rounded-lg border border-white/5 hover:border-primary/30 transition-colors">
+                            <div class="flex items-center gap-2 mb-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-primary">
+                                    <path d="m21 21-4.34-4.34"></path>
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                </svg>
+                                <h4 class="font-semibold text-white">Fraud Investigation</h4>
+                            </div>
+                            <p class="text-sm text-muted-foreground">In-depth analysis of suspicious activities.</p>
+                        </div>
+                        <div class="bg-background/40 p-4 rounded-lg border border-white/5 hover:border-primary/30 transition-colors">
+                            <div class="flex items-center gap-2 mb-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-primary">
+                                    <path d="M16 7h6v6"></path>
+                                    <path d="m22 7-8.5 8.5-5-5L2 17"></path>
+                                </svg>
+                                <h4 class="font-semibold text-white">Transaction Monitoring</h4>
+                            </div>
+                            <p class="text-sm text-muted-foreground">Real-time alert review and pattern detection.</p>
+                        </div>
+                        <div class="bg-background/40 p-4 rounded-lg border border-white/5 hover:border-primary/30 transition-colors">
+                            <div class="flex items-center gap-2 mb-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-primary">
+                                    <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+                                    <path d="M4.268 21a2 2 0 0 0 1.727 1H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"></path>
+                                    <path d="m9 18-1.5-1.5"></path>
+                                    <circle cx="5" cy="14" r="3"></circle>
+                                </svg>
+                                <h4 class="font-semibold text-white">KYC / CDD</h4>
+                            </div>
+                            <p class="text-sm text-muted-foreground">Know Your Customer & Customer Due Diligence.</p>
+                        </div>
+                        <div class="bg-background/40 p-4 rounded-lg border border-white/5 hover:border-primary/30 transition-colors">
+                            <div class="flex items-center gap-2 mb-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-primary">
+                                    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                                    <path d="m9 12 2 2 4-4"></path>
+                                </svg>
+                                <h4 class="font-semibold text-white">AML Compliance</h4>
+                            </div>
+                            <p class="text-sm text-muted-foreground">Adherence to regulatory frameworks and laws.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-1 glass rounded-xl p-6 md:p-8 flex flex-col justify-center">
+                    <div class="flex items-center gap-3 mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8 text-primary">
+                            <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            <rect width="20" height="14" x="2" y="6" rx="2"></rect>
+                        </svg>
+                        <h3 class="text-2xl font-bold text-white">Tools & Tech</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1"><span class="text-sm font-medium text-white">PEGA Portal</span><span class="text-xs text-primary">90%</span></div>
+                            <div class="relative w-full overflow-hidden rounded-full h-2 bg-background/50"><div class="h-full w-full flex-1 bg-primary transition-all" style="width: 90%;"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1"><span class="text-sm font-medium text-white">MSP & CINS</span><span class="text-xs text-primary">85%</span></div>
+                            <div class="relative w-full overflow-hidden rounded-full h-2 bg-background/50"><div class="h-full w-full flex-1 bg-primary transition-all" style="width: 85%;"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1"><span class="text-sm font-medium text-white">MS Office Suite</span><span class="text-xs text-primary">95%</span></div>
+                            <div class="relative w-full overflow-hidden rounded-full h-2 bg-background/50"><div class="h-full w-full flex-1 bg-primary transition-all" style="width: 95%;"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1"><span class="text-sm font-medium text-white">Adobe & Nitro</span><span class="text-xs text-primary">80%</span></div>
+                            <div class="relative w-full overflow-hidden rounded-full h-2 bg-background/50"><div class="h-full w-full flex-1 bg-primary transition-all" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-4 md:px-8 max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-white">Recognition</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="glass p-6 rounded-xl border-t-4 border-t-yellow-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10 text-yellow-500 mb-4">
+                        <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path>
+                        <circle cx="12" cy="8" r="6"></circle>
+                    </svg>
+                    <h3 class="text-xl font-bold text-white mb-2">Best Performer Award</h3>
+                    <p class="text-muted-foreground">Consistently recognized for exceeding productivity and accuracy benchmarks within the organization.</p>
+                </div>
+                <div class="glass p-6 rounded-xl border-t-4 border-t-blue-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10 text-blue-500 mb-4">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    <h3 class="text-xl font-bold text-white mb-2">Customer Excellence</h3>
+                    <p class="text-muted-foreground">Appreciated for delivering outstanding customer satisfaction and service quality.</p>
+                </div>
+                <div class="glass p-6 rounded-xl border-t-4 border-t-green-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10 text-green-500 mb-4">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                        <path d="M2 12h20"></path>
+                    </svg>
+                    <h3 class="text-xl font-bold text-white mb-2">SME Recognition</h3>
+                    <p class="text-muted-foreground">Trusted point of contact for process clarification and providing quality support to team members.</p>
+                </div>
+            </div>
+
+            <div class="mt-8 glass p-8 rounded-xl border border-primary/20 bg-gradient-to-r from-background to-primary/5">
+                <div class="flex flex-col md:flex-row items-center gap-6">
+                    <div class="p-4 bg-primary/10 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 text-primary">
+                            <line x1="6" x2="10" y1="11" y2="11"></line>
+                            <line x1="8" x2="8" y1="9" y2="13"></line>
+                            <line x1="15" x2="15.01" y1="12" y2="12"></line>
+                            <line x1="18" x2="18.01" y1="10" y2="10"></line>
+                            <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"></path>
+                        </svg>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h3 class="text-2xl font-bold text-white mb-2">Beyond the Desk</h3>
+                        <p class="text-muted-foreground mb-4">A competitive spirit translates to success in all fields.</p>
+                        <div class="flex flex-wrap gap-3 justify-center md:justify-start">
+                            <div class="whitespace-nowrap inline-flex items-center rounded-md border px-2.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover-elevate border-transparent text-secondary-foreground bg-background/60 hover:bg-background/80 py-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3 h-3 text-yellow-500 mr-2">
+                                    <path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"></path>
+                                    <path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"></path>
+                                    <path d="M18 9h1.5a1 1 0 0 0 0-5H18"></path>
+                                    <path d="M4 22h16"></path>
+                                    <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path>
+                                    <path d="M6 9H4.5a1 1 0 0 1 0-5H6"></path>
+                                </svg> 
+                                1st Prize - Lloyds Banking Group Indoor Games
+                            </div>
+                            <div class="whitespace-nowrap inline-flex items-center rounded-md border px-2.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 hover-elevate border-transparent text-secondary-foreground bg-background/60 hover:bg-background/80 py-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3 h-3 text-yellow-500 mr-2">
+                                    <path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"></path>
+                                    <path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"></path>
+                                    <path d="M18 9h1.5a1 1 0 0 0 0-5H18"></path>
+                                    <path d="M4 22h16"></path>
+                                    <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path>
+                                    <path d="M6 9H4.5a1 1 0 0 1 0-5H6"></path>
+                                </svg> 
+                                1st Prize - Inter College Carrom Championship
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-4 md:px-8 max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-6 flex items-center gap-2"><span class="text-primary">01.</span> Education</h3>
+                <div class="space-y-6 border-l border-white/10 ml-3 pl-6">
+                    <div class="relative">
+                        <div class="absolute -left-[29px] top-1 w-3 h-3 rounded-full bg-primary"></div>
+                        <h4 class="text-lg font-bold text-white">Bachelor of Commerce (B.Com)</h4>
+                        <p class="text-primary">Mumbai University</p>
+                        <span class="text-sm text-muted-foreground">2016</span>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[29px] top-1 w-3 h-3 rounded-full bg-muted border border-white/20"></div>
+                        <h4 class="text-lg font-bold text-white">HSC</h4>
+                        <p class="text-primary">Maharashtra State Board</p>
+                        <span class="text-sm text-muted-foreground">2011</span>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[29px] top-1 w-3 h-3 rounded-full bg-muted border border-white/20"></div>
+                        <h4 class="text-lg font-bold text-white">SSC</h4>
+                        <p class="text-primary">Maharashtra State Board</p>
+                        <span class="text-sm text-muted-foreground">2009</span>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-6 flex items-center gap-2"><span class="text-primary">02.</span> Languages</h3>
+                <div class="space-y-4">
+                    <div class="space-y-2">
+                        <div class="flex justify-between"><span class="text-white">English</span><span class="text-xs text-muted-foreground">Professional</span></div>
+                        <div class="relative w-full overflow-hidden rounded-full bg-primary/20 h-1.5"><div class="h-full w-full flex-1 bg-primary" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between"><span class="text-white">Hindi</span><span class="text-xs text-muted-foreground">Native</span></div>
+                        <div class="relative w-full overflow-hidden rounded-full bg-primary/20 h-1.5"><div class="h-full w-full flex-1 bg-primary" style="width: 100%;"></div></div>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between"><span class="text-white">Marathi</span><span class="text-xs text-muted-foreground">Native</span></div>
+                        <div class="relative w-full overflow-hidden rounded-full bg-primary/20 h-1.5"><div class="h-full w-full flex-1 bg-primary" style="width: 100%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-4 md:px-8 max-w-5xl mx-auto mb-20">
+            <div class="rounded-xl border bg-card text-card-foreground shadow glass overflow-hidden border-t-primary/50">
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    <div class="p-8 md:p-12 bg-primary/10 flex flex-col justify-between">
+                        <div>
+                            <h2 class="text-3xl font-bold text-white mb-4">Let's Connect</h2>
+                            <p class="text-muted-foreground mb-8">Currently open to opportunities in AML, Compliance, and Fraud Investigation.</p>
+                            <div class="space-y-6">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-10 h-10 rounded-full bg-background flex items-center justify-center text-primary border border-primary/20">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-muted-foreground">Location</p>
+                                        <p class="text-white font-medium">Santacruz East, Mumbai</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4">
+                                    <div class="w-10 h-10 rounded-full bg-background flex items-center justify-center text-primary border border-primary/20">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-muted-foreground">Phone</p>
+                                        <p class="text-white font-medium">+91 8898222713</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4">
+                                    <div class="w-10 h-10 rounded-full bg-background flex items-center justify-center text-primary border border-primary/20">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-muted-foreground">Email</p>
+                                        <p class="text-white font-medium">Mehmood.shaikh250437@gmail.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-12 pt-8 border-t border-primary/20">
+                            <p class="text-sm text-muted-foreground">© 2026 Mehmood Rafique Shaikh</p>
+                        </div>
+                    </div>
+                    <div class="p-8 md:p-12 flex flex-col justify-center gap-6">
+                        <a href="mailto:Mehmood.shaikh250437@gmail.com" class="inline-flex items-center justify-center gap-2 whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover-elevate active-elevate-2 border border-primary-border min-h-10 rounded-md px-8 w-full bg-primary text-background hover:bg-primary/90 font-bold h-16 text-lg shadow-[0_0_20px_rgba(6,182,212,0.2)]">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-2 h-6 w-6"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg> 
+                            Email Me
+                        </a>
+                        <a href="tel:+918898222713" class="inline-flex items-center justify-center gap-2 whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 hover-elevate active-elevate-2 border border-primary/50 text-primary hover:bg-primary/10 font-bold h-16 text-lg shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-2 h-6 w-6"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg> 
+                            Call Me
+                        </a>
+                        <p class="text-center text-muted-foreground text-sm mt-4 italic">Available for immediate contact regarding AML & Compliance roles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>
